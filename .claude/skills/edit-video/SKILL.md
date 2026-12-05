@@ -9,6 +9,8 @@ Keep each project in `video-projects/<slug>/`, preserving the source recording.
 Read the workspace guide and the project's brief or DESIGN.md. If a direction is
 missing, propose a style from `style-library/registry.json` based on the footage.
 
+Run the brand kit check in `../short-form-edit/SKILL.md` before design.
+
 1. Inspect duration, streams, and source resolution with ffprobe. Copy the source
    into the project's assets or reference an explicitly provided local path.
 2. Read `docs/TOOLS-AND-API-KEYS.md` before service setup. Reuse a matching word

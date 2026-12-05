@@ -31,6 +31,18 @@ When the user gives a note on a draft, fix the edit, then offer to write the
 note into the relevant skill or reference as a rule, check, or script change, so
 the next edit starts from it. Record the note and the resulting rule together.
 
+## Brand kit check (before any design)
+
+Before choosing a palette, fonts, or logo treatment, look for the client's brand
+kit: a `DESIGN.<brand>.md`, `assets/brand-tokens.css`, and `assets/brand/`. If the
+brand is named in the footage or brief and the kit is not in this checkout, check
+the repository's other branches (`git ls-remote origin`, then
+`git show <branch>:DESIGN.<brand>.md`) before designing. Copy the kit's files
+unchanged into the project and record the branch and file hashes. Only design an
+unbranded look, or set the brand name as plain text, after reporting that no kit
+was found. (Rule from Tristan's note, 2026-12-05: a WedFlex reel was first built
+without the WedFlex kit, which lived on another branch.)
+
 ## Establish the edit
 
 1. Read the scoped workspace guide, `MOTION_PHILOSOPHY.md`, and the HyperFrames
